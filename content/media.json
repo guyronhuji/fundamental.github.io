@@ -1,0 +1,496 @@
+{
+  "nature": {
+    "stories": 132,
+    "countries": 27,
+    "languages": 17,
+    "asOf": "28 November 2026",
+    "altmetric": 130,
+    "percentile": 99,
+    "accesses": "about 37,000"
+  },
+  "sections": [
+    {
+      "id": "radio",
+      "title": "Radio and podcasts",
+      "items": [
+        {
+          "date": "2026-11-24",
+          "outlet": "The Daniel Mael Show",
+          "title": "Interview on the Nature breast-cancer study",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://youtu.be/4dGYlyHyBqs",
+              "label": "Watch on YouTube"
+            },
+            {
+              "url": "https://open.spotify.com/episode/6pLNxJdPGicY9TalSmA5XW",
+              "label": "Listen on Spotify"
+            }
+          ],
+          "note": "Long-form conversation about the blood test and what it could mean for patients",
+          "kind": "Podcast (video and audio)"
+        },
+        {
+          "date": "2026-11-23",
+          "outlet": "Ark Media, with Romy Neumark",
+          "title": "Segment on the Nature breast-cancer study",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://open.spotify.com/episode/1T9Nv4EtZETLtsvEBVj3Bj",
+              "label": "Listen on Spotify"
+            }
+          ],
+          "note": "Guy Ron's segment is the last one in the episode",
+          "kind": "Podcast"
+        },
+        {
+          "date": "2026-11",
+          "outlet": "Galey Tzahal, סיכום השבוע",
+          "title": "ראיון על המחקר ב-Nature",
+          "lang": "he",
+          "links": [],
+          "note": "Interview segment on the Nature study (8 min 30 s)",
+          "kind": "Radio",
+          "audio": "/audio/glz-korach-sharki-2026-11-12.mp3"
+        },
+        {
+          "date": "2026-11-12",
+          "outlet": "Galey Tzahal, בוקר טוב ישראל (Efi Triger)",
+          "title": "האם בדיקת דם פשוטה תוכל לזהות סרטן שד בשלב מוקדם ולנבא את חזרת המחלה?",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://www.ifatmediasite.com/ms/radio/2026/11/12/14987123.mp3",
+              "label": "Listen (MP3)"
+            }
+          ],
+          "note": "Morning-show phone interview",
+          "kind": "Radio"
+        }
+      ]
+    },
+    {
+      "id": "own-words",
+      "title": "In our own words",
+      "items": [
+        {
+          "date": "2026-11-15",
+          "outlet": "Springer Nature Research Communities",
+          "title": "Looking for the few cells that matter",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://communities.springernature.com/posts/looking-for-the-few-cells-that-matter",
+              "label": ""
+            }
+          ],
+          "note": "Behind-the-paper essay on the Nature study",
+          "kind": "Essay"
+        },
+        {
+          "date": "2026-11",
+          "outlet": "funint.page",
+          "title": "How a blood test finds early breast cancer",
+          "lang": "en",
+          "links": [
+            {
+              "url": "/explainers/liquid-biopsy/",
+              "label": "Watch on our liquid biopsy explainer"
+            }
+          ],
+          "note": "A 2½-minute video with English captions, made by Guy Ron",
+          "kind": "Video"
+        },
+        {
+          "date": "2019-10-15",
+          "outlet": "Israel Science Foundation, מחקר בגובה העיניים",
+          "title": "שיטה זולה ויעילה לחשיפתה של פיזיקה חדשה",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://isf.org.il/layperson-reports/%D7%A9%D7%99%D7%98%D7%94-%D7%96%D7%95%D7%9C%D7%94-%D7%95%D7%99%D7%A2%D7%99%D7%9C%D7%94-%D7%9C%D7%97%D7%A9%D7%99%D7%A4%D7%AA%D7%94-%D7%A9%D7%9C-20190820084919.html",
+              "label": ""
+            }
+          ],
+          "note": "Plain-language research summary",
+          "kind": "Article"
+        }
+      ]
+    },
+    {
+      "id": "nature-2026",
+      "title": "The breast-cancer blood test (Nature, 2026)",
+      "paper": {
+        "title": "Epigenetic heterogeneity in breast tumours informs diagnosis and prognosis",
+        "journal": "Nature (2026)",
+        "url": "https://www.nature.com/articles/s41586-026-11230-y"
+      },
+      "items": [
+        {
+          "date": "2026-11-16",
+          "outlet": "מגזין את (At)",
+          "title": "במקום ממוגרפיה? בדיקת דם חדשה עשויה לסייע בגילוי מוקדם של סרטן השד",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://www.atmag.co.il/%D7%91%D7%93%D7%99%D7%A7%D7%AA-%D7%93%D7%9D-%D7%9C%D7%92%D7%99%D7%9C%D7%95%D7%99-%D7%9E%D7%95%D7%A7%D7%93%D7%9D-%D7%A1%D7%A8%D7%98%D7%9F-%D7%94%D7%A9%D7%93/",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11-14",
+          "outlet": "OncoDaily",
+          "title": "Hidden Basal-Like Cells in Luminal Breast Cancer: Nature Study Reveals New Epigenetic Signals of Recurrence",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://oncodaily.com/breast-oncology/luminal-breast-cancer",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "outlet": "Medical Xpress",
+          "title": "Experimental blood test detects early breast cancer and predicts recurrence",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://medicalxpress.com/news/2026-11-experimental-blood-early-breast-cancer.html",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "outlet": "ecancer",
+          "title": "New blood test detects early breast cancer and predicts its return",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://ecancer.org/en/news/29180-new-blood-test-detects-early-breast-cancer-and-predicts-its-return",
+              "label": ""
+            }
+          ],
+          "note": "Includes quotes from Guy Ron"
+        },
+        {
+          "date": "2026-11-13",
+          "outlet": "Newsweek (via Yahoo News)",
+          "title": "Breast cancer blood test spots hidden threat that could cause it to return",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://www.yahoo.com/news/science/articles/breast-cancer-blood-test-spots-160823409.html",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "outlet": "Infobae (Argentina)",
+          "title": "Cáncer de mama: cómo es la prueba de sangre que detecta tumores en etapas tempranas y estima el riesgo de reaparición",
+          "lang": "es",
+          "links": [
+            {
+              "url": "https://www.infobae.com/salud/ciencia/2026/11/12/cancer-de-mama-como-es-la-prueba-de-sangre-que-detecta-tumores-en-etapas-tempranas-y-estima-el-riesgo-de-reaparicion/",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "outlet": "Israel National News",
+          "title": "Israeli blood test detects early breast cancer",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://www.israelnationalnews.com/news/436670",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "outlet": "Xinhua",
+          "title": "Researchers develop blood test to detect early-stage breast cancer, predict recurrence",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://english.news.cn/20261112/9e273ada8d4148a3bfb1db71c94ac2ac/c.html",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "outlet": "ynet",
+          "title": "מחקר ישראלי פורץ דרך: בדיקת דם מזהה מי בסיכון לחזרת סרטן השד",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://www.ynet.co.il/health/article/bksnnvlaze",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "outlet": "The Times of Israel",
+          "title": "Israeli blood test detects early breast cancer with 95% accuracy",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://www.timesofisrael.com/israeli-blood-test-detects-early-breast-cancer-with-95-accuracy/",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "outlet": "Ynetnews",
+          "title": "New Israeli blood test detects early breast cancer, predicts risk of recurrence",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://www.ynetnews.com/health_science/article/hkqvwvzage",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11",
+          "outlet": "CLP Magazine",
+          "title": "Study Finds Blood Test May Detect Early Breast Cancer, Predict Recurrence",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://clpmag.com/?p=93601",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11",
+          "outlet": "Jewish News (UK)",
+          "title": "Israeli scientists develop blood test that detects early breast cancer with 95% accuracy",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://www.jewishnews.co.uk/israeli-scientists-develop-blood-test-that-detects-early-breast-cancer-with-95-accuracy/",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11",
+          "outlet": "The Times of Israel (blog)",
+          "title": "New Blood Test Detects Early Breast Cancer, Predicts Recurrence",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://blogs.timesofisrael.com/new-blood-test-detects-early-breast-cancer-predicts-recurrence/",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-11",
+          "outlet": "הידען (Hayadan)",
+          "title": "בדיקת דם לסרטן השד מזהה גידולים מוקדמים ומנבאת את חזרת המחלה",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://www.hayadan.org.il/blood-test-early-breast-cancer-recurrence",
+              "label": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epinuc-2022",
+      "title": "The EPINUC liquid biopsy (Nature Biotechnology, 2022)",
+      "paper": {
+        "title": "Multiplexed, single-molecule, epigenetic analysis of plasma-isolated nucleosomes for cancer diagnostics",
+        "journal": "Nature Biotechnology 41, 212–221 (2023; online September 2022)",
+        "url": "https://doi.org/10.1038/s41587-022-01447-3"
+      },
+      "items": [
+        {
+          "date": "2022-10-12",
+          "outlet": "ScienceDaily",
+          "title": "Putting liquid biopsies on solid ground: Cancer diagnosis from a milliliter of blood",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://sciencedaily.com/releases/2022/10/221012103135.htm",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2022-09-09",
+          "outlet": "The Times of Israel",
+          "title": "In first, new Israeli blood test could detect pancreatic, colorectal cancers",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://www.timesofisrael.com/in-first-new-israeli-blood-test-could-detect-pancreatic-colorectal-cancers/",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2022-09-09",
+          "outlet": "N12 / mako",
+          "title": "קפיצת מדרגה: היתכנות לבדיקות דם אמינות ומדויקות לאבחון סרטן",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://www.mako.co.il/news-science/2022_q3/Article-7ee379d2b721381027.htm",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2022-09-08",
+          "outlet": "The Jerusalem Post",
+          "title": "Could cancer be diagnosed by doing a liquid biopsy? - study",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://www.jpost.com/health-and-wellness/article-716680",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2022-09-08",
+          "outlet": "רשת 13 (Reshet 13)",
+          "title": "טיפת דם לאבחון סרטן: היתכנות לבדיקות דם אמינות לאבחון המחלה",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://13tv.co.il/item/news/domestic/health/cancer-test-903258740/",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2022-09-08",
+          "outlet": "ערוץ 7 (Arutz 7)",
+          "title": "בדיקות דם לאבחון סרטן: מחקר מכון ויצמן",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://www.inn.co.il/news/576859",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2022-09-08",
+          "outlet": "Israel National News",
+          "title": "Putting liquid biopsies on solid ground: Cancer diagnosis from a milliliter of blood",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://www.israelnationalnews.com/news/359363",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2022-09-08",
+          "outlet": "ynet",
+          "title": "מכון ויצמן: \"פיתחנו טכנולוגיה לבדיקת דם לגילוי סרטן בדיוק של 92%\"",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://www.ynet.co.il/health/article/sy2imopej",
+              "label": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "title": "Physics",
+      "items": [
+        {
+          "date": "2026-09",
+          "outlet": "גלובס (Globes), print edition",
+          "title": "פרופ' גיא רון על הסתרת נשק גרעיני בחלל",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://share.ifat.com/item?encID=R_SLA_geVxuuD0yRzsiQUlaWSwxEqualsXxEqualsX&itemType=clip&rel=father",
+              "label": "Read the print clip"
+            }
+          ]
+        },
+        {
+          "date": "2024-03",
+          "outlet": "גלובס (Globes)",
+          "title": "מעבדת ענק סינית שנבנית מתחת לאדמה תנסה לפצח ראשונה את אחת מתעלומות היקום",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://www.globes.co.il/news/article.aspx?did=1001474446",
+              "label": ""
+            }
+          ],
+          "note": "Guy Ron explains neutrino physics and the JUNO experiment"
+        },
+        {
+          "date": "2014",
+          "outlet": "הידען (Hayadan)",
+          "title": "אושר ניסוי של חוקרים ישראלים לבירור גודלם של הפרוטונים במאיץ החלקיקים PSI",
+          "lang": "he",
+          "links": [
+            {
+              "url": "https://www.hayadan.org.il/guy-ron-cern-2306149",
+              "label": ""
+            }
+          ],
+          "note": "On the approval of the MUSE proton-radius experiment"
+        }
+      ]
+    },
+    {
+      "id": "releases",
+      "title": "Press releases",
+      "items": [
+        {
+          "date": "2026-11",
+          "outlet": "Hebrew University (via EurekAlert!)",
+          "title": "New blood test detects early breast cancer and predicts its return",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://www.eurekalert.org/news-releases/1151653",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "date": "2022-09-08",
+          "outlet": "Weizmann Institute (reprinted by ecancer)",
+          "title": "Putting liquid biopsies on solid ground: Cancer diagnosis from a milliliter of blood",
+          "lang": "en",
+          "links": [
+            {
+              "url": "https://ecancer.org/en/news/22267-putting-liquid-biopsies-on-solid-ground-cancer-diagnosis-from-a-milliliter-of-blood",
+              "label": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
